@@ -1,0 +1,7 @@
+KH01,Lap trinh Python,20,1500000
+KH02,Lap trinh C,15,900000
+KH03,Thiet ke web,25,2000000
+KH04,Co so du lieu,18,1200000
+KH05,Tin hoc van phong,10,800000
+cut -d',' -f2,4 khoahoc.csv > hocphi.csv
+tail -n 3 khoahoc.csv > cuoikhoa.csv
